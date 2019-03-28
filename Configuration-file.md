@@ -13,6 +13,7 @@ current-workspace = #0053a0
 
 [volume]
 volume-icon = 
+volume-scroll = true
 
 [power]
 power-icon = 
