@@ -1,0 +1,21 @@
+Currently supported and default config :
+
+`height = 33
+# Width is screen width if not present here
+width = 0
+# Opacity between 0 and 100
+opacity = 40
+
+[workspaces]
+# Selected workspace background color
+current-workspace = #0053a0
+
+[volume]
+volume-icon = 
+
+[power]
+power-icon = 
+
+[tray]
+# Tray padding/Tray icons margin
+tray-padding = 5`
