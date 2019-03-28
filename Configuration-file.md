@@ -13,6 +13,7 @@ current-workspace = #0053a0
 
 [volume]
 volume-icon = 
+# Change volume by scrolling on it
 volume-scroll = true
 
 [power]
