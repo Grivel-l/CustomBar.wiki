@@ -18,6 +18,6 @@ volume-icon = 
 power-icon = 
 
 [tray]
-# Tray padding/Tray icons margin
+# Tray icons sizes are square of `height - tray-padding` pixels
 tray-padding = 5
 ~~~
