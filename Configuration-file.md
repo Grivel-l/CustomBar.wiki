@@ -1,6 +1,7 @@
 Currently supported and default config :
 
-`height = 33
+~~~
+height = 33
 # Width is screen width if not present here
 width = 0
 # Opacity between 0 and 100
@@ -18,4 +19,5 @@ power-icon = 
 
 [tray]
 # Tray padding/Tray icons margin
-tray-padding = 5`
+tray-padding = 5
+~~~
