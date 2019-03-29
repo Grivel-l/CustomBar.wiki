@@ -10,6 +10,8 @@ opacity = 40
 [workspaces]
 # Selected workspace background color
 current-workspace = #0053a0
+# Enable click to switch between workspaces
+workspace-click = true
 
 [volume]
 volume-icon = 
