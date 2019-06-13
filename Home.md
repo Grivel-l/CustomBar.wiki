@@ -33,6 +33,6 @@ current-color = #0053a0
 click = true
 
 [time]
-# Make the time module clickable to print seconds
+# Enable click to print seconds
 click = true
 ~~~
