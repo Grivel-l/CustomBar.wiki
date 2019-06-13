@@ -1,0 +1,4 @@
+~~~
+[time]
+click = true
+~~~
